@@ -1,0 +1,3 @@
+/home/al/Downloads/pp_project/pp_project/build/CMakeFiles/animals.dir
+/home/al/Downloads/pp_project/pp_project/build/CMakeFiles/edit_cache.dir
+/home/al/Downloads/pp_project/pp_project/build/CMakeFiles/rebuild_cache.dir

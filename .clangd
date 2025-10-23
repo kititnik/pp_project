@@ -1,0 +1,7 @@
+CompileFlags:
+  Add: [
+    "-resource-dir=/Users/kititnik/Documents/Projects/ppclang/build/lib/clang/15.0.4",
+    "-isystem", "/Users/kititnik/Documents/Projects/ppclang/build/include",
+    "-nostdinc",
+    "-I/Users/kititnik/Documents/Projects/ppclang/build/include"
+  ]
